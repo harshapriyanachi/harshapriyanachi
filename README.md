@@ -1,2 +1,2 @@
-# Harsha-Priya-Nachi
+# Harsha Priya Nachi
 Data Science portfolio
