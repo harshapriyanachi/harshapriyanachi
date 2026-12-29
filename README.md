@@ -1,4 +1,3 @@
-
 # Hi, I'm Harsha Priya Nachi
 
 ### Data Science | Data Analytics | Business Intelligence
